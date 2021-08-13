@@ -1,1 +1,0 @@
-![](https://github.com/MahdiMotallebi/Shop-Slider/blob/master/Wiki_img/preview.png)
